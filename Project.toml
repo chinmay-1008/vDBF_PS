@@ -1,0 +1,24 @@
+name = "vDBF_PS"
+uuid = "2962190b-de9b-4f61-bead-ce0506402a95"
+version = "0.1.0"
+authors = ["Shrikhande Chinmay <cshrikh@iu.edu>"]
+
+[deps]
+Dictionaries = "85a47980-9c8c-11e8-2b9f-f7ca1fa99fb4"
+LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
+Optim = "429524aa-4258-5aef-a3af-852621145aeb"
+PauliStrings = "f07625cc-80e4-4099-a362-36a3484d9bcc"
+Printf = "de0858da-6303-5e67-8744-51eddeeeb8d7"
+Random = "9a3f8284-a2c9-5f02-9a11-845980a1fd5c"
+StatProfilerHTML = "a8a75453-ed82-57c9-9e16-4cd1196ecbf5"
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[compat]
+Dictionaries = "0.4.6"
+LinearAlgebra = "1.12.0"
+Optim = "1.13.3"
+PauliStrings = "1.8.0"
+Printf = "1.11.0"
+Random = "1.11.0"
+StatProfilerHTML = "1.0.0"
+Test = "1.11.0"
